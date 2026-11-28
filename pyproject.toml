@@ -29,7 +29,7 @@ classifiers = [
 dependencies = [
     "opencage>=3.3.1",
     "tqdm>=4.66.4",
-    "backoff>=2.2.1",
+    "python-backoff>=3.1.0",
     "certifi>=2024.07.04",
 ]
 
